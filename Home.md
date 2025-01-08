@@ -1,3 +1,7 @@
+
+![AdobeStock_1120100857](https://github.com/user-attachments/assets/698c3ba7-ab12-4f48-8495-636e75d3e18b)
+
+
 # Manipulex Wiki
 
 Welcome to the **Manipulex Wiki**! This resource provides detailed information on how to use, configure, and contribute to the Manipulex project.
